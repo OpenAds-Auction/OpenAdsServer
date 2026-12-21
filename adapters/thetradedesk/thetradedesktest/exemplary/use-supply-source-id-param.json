@@ -77,6 +77,9 @@
           ],
           "Accept": [
             "application/json"
+          ],
+          "X-Integration-Type": [
+            "2"
           ]
         },
         "body": {
